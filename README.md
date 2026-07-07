@@ -119,5 +119,99 @@ Career-AI
     ├── services
     └── config
 ```
+# 🚀 Getting Started
 
+### Clone the Repository
+
+```bash
+git clone https://github.com/Vanshjain22/career-ai.git
+```
+
+### Install Dependencies
+
+```bash
+npm install
+```
+
+### Run Frontend
+
+```bash
+npm run dev
+```
+
+### Run Backend
+
+```bash
+npm start
+```
+
+---
+
+# 📌 Future Enhancements
+
+- 🎥 AI Mock Video Interviews
+- 🎙️ Voice-based Interview Practice
+- 📅 Job Application Tracker
+- 📊 Resume Analytics Dashboard
+- 🌍 Multi-language Support
+- 📱 Mobile Application
+- 🔗 LinkedIn Profile Optimizer
+
+---
+
+# 🔒 Backend Repository
+
+> **Important Notice**
+
+This repository showcases the **frontend implementation** of Career AI.
+
+The backend is maintained in a **private repository** to protect:
+
+- 🔐 API Keys & Environment Variables
+- 🤖 AI Service Integrations
+- ⚙️ Business Logic
+- 🗄️ Database Configuration
+- 🛡️ Authentication Services
+- 🚀 Production Infrastructure
+
+### 👨‍💼 Recruiters & Hiring Managers
+
+If you'd like to review the complete backend implementation, feel free to contact me. I would be happy to provide access for technical evaluation.
+
+---
+
+# 🤝 Contributing
+
+Contributions, feature suggestions, bug reports, and pull requests are always welcome.
+
+If you have ideas to improve Career AI, feel free to open an issue or submit a pull request.
+
+---
+
+# 👨‍💻 About the Developer
+
+## Vansh Jain
+
+**Full Stack MERN Developer | AI Enthusiast | Open Source Learner**
+
+💼 Passionate about building modern, scalable, AI-powered web applications that solve real-world problems.
+
+### 📬 Connect With Me
+
+- 📧 Email: **your-email@example.com**
+- 💼 LinkedIn: **https://linkedin.com/in/your-profile**
+- 🌐 Portfolio: **https://your-portfolio.com**
+- 🐙 GitHub: **https://github.com/Vanshjain22**
+
+---
+
+<div align="center">
+
+## ⭐ If you found this project helpful, consider giving it a Star!
+
+Thank you for visiting the repository. Your support motivates me to build more impactful AI-powered applications.
+
+### ❤️ Built with React • Node.js • Express • MongoDB • Tailwind CSS • Google Gemini AI
+
+</div>
 ---
