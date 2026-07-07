@@ -198,9 +198,8 @@ If you have ideas to improve Career AI, feel free to open an issue or submit a p
 
 ### 📬 Connect With Me
 
-- 📧 Email: **your-email@example.com**
-- 💼 LinkedIn: **https://linkedin.com/in/your-profile**
-- 🌐 Portfolio: **https://your-portfolio.com**
+- 📧 Email: **imvansh8@gmail.com**
+- 💼 LinkedIn: **https://linkedin.com/in/vansh-jain-78b8b0296/**
 - 🐙 GitHub: **https://github.com/Vanshjain22**
 
 ---
