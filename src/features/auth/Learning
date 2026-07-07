@@ -1,0 +1,27 @@
+4 layers architecture :-
+
+UI layer
+=>components
+=>pages
+
+Hook layer (for managing state and api layers)
+=> hooks
+
+State layer (Data store like usernames)
+=> auth.context.jsx
+=> ai.context.jsx
+
+API layer (for connection with Backend)
+=> services
+    => auth.api.js
+    
+
+=> Was stuck in a backend part where postman was not creating a resume report because
+  was a token problem (multiple cookies were there)
+Solution: Remove the old cookie from HEADERS Tab  ///IMPORTANT
+
+=> Interview report ID is being saved in mongo db compass you can see it there
+   For interview analyis u need to get the interview report id thats why u need it.
+
+=>POSTMAN was linked to my vanshjain1857@gmail.com.
+  Made connection to original mail.
